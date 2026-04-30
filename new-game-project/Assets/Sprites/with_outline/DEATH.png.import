@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bnrakt8yxp7h5"
-path="res://.godot/imported/Swamp.png-5e5c57d3c5e9b6ceb996731f64f65f16.ctex"
+uid="uid://d0gf2le3fhyl5"
+path="res://.godot/imported/DEATH.png-e6158d425699f432e4043805cf9b20b9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Swamp.png"
-dest_files=["res://.godot/imported/Swamp.png-5e5c57d3c5e9b6ceb996731f64f65f16.ctex"]
+source_file="res://Assets/Sprites/with_outline/DEATH.png"
+dest_files=["res://.godot/imported/DEATH.png-e6158d425699f432e4043805cf9b20b9.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bs3f031ryyif5"
-path="res://.godot/imported/Swamp_Water.png-9b21afd8d8ebd3a5bd0d09d01bcdb1a7.ctex"
+uid="uid://w2h24iu2fseq"
+path="res://.godot/imported/IDLE.png-23501109d00da475eb7346ddb1a55eb5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Swamp_Water.png"
-dest_files=["res://.godot/imported/Swamp_Water.png-9b21afd8d8ebd3a5bd0d09d01bcdb1a7.ctex"]
+source_file="res://Assets/Sprites/with_outline/IDLE.png"
+dest_files=["res://.godot/imported/IDLE.png-23501109d00da475eb7346ddb1a55eb5.ctex"]
 
 [params]
 
